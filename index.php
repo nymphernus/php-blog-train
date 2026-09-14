@@ -13,6 +13,7 @@
         <div class="row">
             <div class="col-md-8">
                 Основная часть сайта
+                <br><a href="https://github.com/nymphernus/php-blog-train"> GitHub проекта </a>
             </div>
             <?php require 'blocks/aside.php'; ?>
         </div>
