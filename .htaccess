@@ -1,0 +1,11 @@
+ServerSignature Off
+AddDefaultCharset UTF-8
+
+ErrorDocument 404 /error.php
+ErrorDocument 400 /error.php
+
+RewriteEngine On
+RewriteBase /
+
+RewriteRule ^Регистрация?$ reg.php [NC,L]
+RewriteRule ^Вход?$ login.php [NC,L]
