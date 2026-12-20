@@ -3,10 +3,10 @@
 <head>
     <?php
     $website_title = 'Регистрация на сайте';
-    require 'blocks/head.php'; ?>
+    require '../../blocks/head.php'; ?>
 </head>
 <body class="d-flex flex-column min-vh-100">
-    <?php require 'blocks/header.php'; ?>
+    <?php require '../../blocks/header.php'; ?>
 
     <main class="container my-5 flex-grow-1">
         <div class="row">
@@ -30,14 +30,13 @@
                     <button type="button" id="reg_user" class="btn btn-success mt-3" name="button">Зарегистрироваться</button>
                 </form>
             </div>
-            <?php require 'blocks/aside.php'; ?>
         </div>
     </main>
 
 
 
 
-    <?php require 'blocks/footer.php'; ?>
+    <?php require '../../blocks/footer.php'; ?>
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 
@@ -49,7 +48,7 @@
            var pass = $('#pass').val();
 
            $.ajax({
-               url: '/registration/reg_action.php',
+               url: '/auth/registration/reg_action.php',
                type: 'POST',
                cache: false,
                data: {'username': name, 'email': email, 'login': login, 'pass': pass},

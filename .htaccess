@@ -7,5 +7,12 @@ ErrorDocument 400 /error.php
 RewriteEngine On
 RewriteBase /
 
-RewriteRule ^Регистрация?$ reg.php [NC,L]
-RewriteRule ^Вход?$ login.php [NC,L]
+RewriteRule ^Регистрация?$ auth/registration/reg.php [NC,L]
+RewriteRule ^Вход?$ auth/login/login.php [NC,L]
+RewriteRule ^Профиль?$ auth/login/login.php [NC,L]
+RewriteRule ^Редактирование?$ article.php [NC,L]
+
+RewriteRule ^Переменные?$ less/varib.php [NC,L]
+RewriteRule ^Инъекции?$ less/inj.php [NC,L]
+RewriteRule ^Операторы?$ less/op.php [NC,L]
+RewriteRule ^Массивы?$ less/arr.php [NC,L]

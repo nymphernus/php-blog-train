@@ -32,22 +32,13 @@ if ($error != '') {
 }
 
 // 5. Хеширование
-$hash = $login;
-$pass_hash = md5($pass . $hash);
+$pass = md5($pass . $login);
 
 // 6. Подключение и запись в БД
-$user     = 'admin';
-$password = '1234';
-$db       = 'default_train';
-$host     = 'db';
-$port     = '5432';
-
-$dsn = "pgsql:host=$host;port=$port;dbname=$db";
-
-$pdo = new PDO($dsn, $user, $password);
+require_once '../../connect.php';
 
 $sql = 'INSERT INTO users (name, email, login, pass) VALUES (?, ?, ?, ?)';
 $query = $pdo->prepare($sql);
-$query->execute([$username, $email, $login, $pass_hash]);
+$query->execute([$username, $email, $login, $pass]);
 
 echo 'Готово';
